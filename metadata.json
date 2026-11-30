@@ -1,0 +1,6 @@
+{
+  "name": "Cafú — Vive el café diferente",
+  "description": "Experiencia interactiva y gamificada para descubrir Cafú, las esferas de café helado colombiano sin vaso. Dale la vuelta al momento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
